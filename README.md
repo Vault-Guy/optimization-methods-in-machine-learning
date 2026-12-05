@@ -32,7 +32,9 @@
 | 4 | Гладкость, выпуклость и условия оптимальности | [PDF](pdf/seminar04_theory.pdf) · [Colab](https://colab.research.google.com/github/Vault-Guy/optimization-methods-in-machine-learning/blob/main/seminars/seminar04/seminar04_computational_tasks.ipynb) |
 | 5 | Скорость сходимости градиентного спуска | [PDF](pdf/seminar05_theory.pdf) · [Colab](https://colab.research.google.com/github/Vault-Guy/optimization-methods-in-machine-learning/blob/main/seminars/seminar05/seminar05_computational_tasks.ipynb) |
 | 6 | Матричное и автоматическое дифференцирование | [PDF](pdf/seminar06_theory.pdf) · [Colab](https://colab.research.google.com/github/Vault-Guy/optimization-methods-in-machine-learning/blob/main/seminars/seminar06/seminar06_computational_tasks.ipynb) |
+| 7 | Метод Ньютона и условие Армихо | [PDF](pdf/seminar07_theory.pdf) |
 | 8 | Предобусловливание | [PDF](pdf/seminar08_theory.pdf) · [Colab](https://colab.research.google.com/github/Vault-Guy/optimization-methods-in-machine-learning/blob/main/seminars/seminar08/seminar08_computational_tasks.ipynb) · [исходник](seminars/seminar08/seminar08_theory.tex) |
+| 9 | Ускоренный метод Нестерова | [PDF](pdf/seminar09_theory.pdf) |
 
 ## Домашние лабораторные
 
