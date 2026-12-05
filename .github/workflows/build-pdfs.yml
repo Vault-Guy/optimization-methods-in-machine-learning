@@ -68,7 +68,7 @@ jobs:
               --output "/tmp/HSE-theme/${file}"
           done
 
-          for lecture in lectures/lecture01 lectures/lecture02 lectures/lecture03 lectures/lecture04 lectures/lecture05 lectures/lecture06 lectures/lecture07 lectures/lecture08 lectures/lecture09 lectures/lecture10 lectures/lecture11
+          for lecture in lectures/lecture01 lectures/lecture02 lectures/lecture03 lectures/lecture04 lectures/lecture05 lectures/lecture06 lectures/lecture07 lectures/lecture08 lectures/lecture09 lectures/lecture10 lectures/lecture11 lectures/lecture12
           do
             rm -rf "${lecture}/HSE-theme"
             cp -R /tmp/HSE-theme "${lecture}/HSE-theme"
@@ -86,6 +86,7 @@ jobs:
           python lectures/lecture09/generate_figures.py
           python lectures/lecture10/generate_figures.py
           python lectures/lecture11/generate_figures.py
+          python lectures/lecture12/generate_figures.py
 
       - name: Build lecture 1
         working-directory: lectures/lecture01
@@ -142,6 +143,11 @@ jobs:
         run: |
           latexmk -pdf -interaction=nonstopmode -halt-on-error lecture11_heavy_ball.tex
 
+      - name: Build lecture 12
+        working-directory: lectures/lecture12
+        run: |
+          latexmk -pdf -interaction=nonstopmode -halt-on-error lecture12_nesterov.tex
+
       - name: Collect PDFs
         run: |
           mkdir -p pdf
@@ -156,6 +162,7 @@ jobs:
           cp lectures/lecture09/lecture09_newton.pdf pdf/
           cp lectures/lecture10/lecture10_preconditioning.pdf pdf/
           cp lectures/lecture11/lecture11_heavy_ball.pdf pdf/
+          cp lectures/lecture12/lecture12_nesterov.pdf pdf/
 
       - name: Upload PDFs as workflow artifact
         uses: actions/upload-artifact@v4

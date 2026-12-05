@@ -19,6 +19,7 @@
 | 9 | Метод Ньютона: от градиента к кривизне | [PDF](pdf/lecture09_newton.pdf) | [LaTeX](lectures/lecture09/lecture09_newton.tex) · [графики](lectures/lecture09/generate_figures.py) |
 | 10 | Предобусловливание и геометрия методов оптимизации | [PDF](pdf/lecture10_preconditioning.pdf) | [LaTeX](lectures/lecture10/lecture10_preconditioning.tex) · [графики](lectures/lecture10/generate_figures.py) · [план](lectures/lecture10/plan.md) |
 | 11 | Метод тяжёлого шарика | [PDF](pdf/lecture11_heavy_ball.pdf) | [LaTeX](lectures/lecture11/lecture11_heavy_ball.tex) · [графики](lectures/lecture11/generate_figures.py) · [план](lectures/lecture11/plan.md) |
+| 12 | Ускоренный метод Нестерова | [PDF](pdf/lecture12_nesterov.pdf) | [LaTeX](lectures/lecture12/lecture12_nesterov.tex) · [графики](lectures/lecture12/generate_figures.py) · [план](lectures/lecture12/plan.md) |
 
 > PDF собираются автоматически GitHub Actions после изменений исходников. Если ссылки временно недоступны сразу после коммита, нужно дождаться завершения workflow **Build course PDFs**.
 
@@ -56,6 +57,7 @@ lectures/
   lecture09/
   lecture10/
   lecture11/
+  lecture12/
 seminars/
   seminar02/
     seminar02_theory.tex
