@@ -39,6 +39,8 @@
 | № | Тема | Материалы |
 |---|---|---|
 | 1 | Геометрия задачи оптимизации и градиентные методы | [описание](labs/lab01/README.md) · [ноутбук](labs/lab01/lab01_geometry_gd.ipynb) · [открыть в Colab](https://colab.research.google.com/github/Vault-Guy/optimization-methods-in-machine-learning/blob/main/labs/lab01/lab01_geometry_gd.ipynb) |
+| 2 | Сходимость, автоматическое дифференцирование, выбор шага и метод Ньютона | [описание](labs/lab02/README.md) · [ноутбук](labs/lab02/lab02_optimization_colab.ipynb) · [открыть в Colab](https://colab.research.google.com/github/Vault-Guy/optimization-methods-in-machine-learning/blob/main/labs/lab02/lab02_optimization_colab.ipynb) |
+| 3 | Предобусловливание и методы с инерцией | [описание](labs/lab03/README.md) · [ноутбук](labs/lab03/lab03_preconditioning_momentum.ipynb) · [открыть в Colab](https://colab.research.google.com/github/Vault-Guy/optimization-methods-in-machine-learning/blob/main/labs/lab03/lab03_preconditioning_momentum.ipynb) |
 
 Каждая лабораторная хранится в отдельном каталоге `labs/labXX/`; при необходимости внутри неё добавляются `data/` и `assets/`. Решения в публичный репозиторий не выкладываются.
 
